@@ -83,7 +83,7 @@ In 4-bit mode, only the upper 4 data pins (D4-D7) are used, and data is sent in 
 Step-by-Step Guide:
 Clone this repository:
 
-git clone https://github.com/gmostofabd/AT89C51_LCD_Keypad_Interfacing.git
+git clone 
 Compile the Assembly Code: Open the AT89C51_LCD_Keypad.asm file in MIDE-51 or any compatible IDE, and compile it to generate the HEX file.
 
 Simulate in Proteus: Open Proteus Design Suite, load the provided simulation file, and run the simulation to observe the interface's functionality.
